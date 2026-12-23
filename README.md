@@ -20,7 +20,7 @@ Note that PICOCast requires the device to be connected to a WiFi network in orde
 - PICOCastSetShowAuthorization: https://developer-global.pico-interactive.com/reference/unity/latest/PXR_Enterprise/#PICOCastSetShowAuthorization
 - PICOCastGetShowAuthorization: https://developer-global.pico-interactive.com/reference/unity/latest/PXR_Enterprise/#PICOCastGetShowAuthorization
 ### Resolution/bitrate
-- PICOCastSetOption: https://developer-global.pico-interactive.com/reference/unity/latest/PXR_Enterprise/#PICOCastGetShowAuthorization
+- PICOCastSetOption: https://developer-global.pico-interactive.com/reference/unity/latest/PXR_Enterprise/#PICOCastSetOption
 - PICOCastGetOptionOrStatus: https://developer-global.pico-interactive.com/reference/unity/latest/PXR_Enterprise/#PICOCastGetOptionOrStatus
 
 ## Demo
